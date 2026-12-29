@@ -4,4 +4,4 @@
 
 
 
-![](https://i.postimg.cc/dtJBmWqj/Screenshot-2024-11-10-043319.jpg)
+![](https://i.postimg.cc/V6kWZRNt/gentsmotd.jpg)
