@@ -4,4 +4,4 @@
 
 
 
-![](https://i.postimg.cc/V6kWZRNt/gentsmotd.jpg)
+![](https://i.postimg.cc/Mp8673sG/motd-original.jpg)
